@@ -1,0 +1,16 @@
+{
+  "name": "zohan-design",
+  "owner": {
+    "name": "ZohanL"
+  },
+  "metadata": {
+    "description": "ZohanL's private design marketplace."
+  },
+  "plugins": [
+    {
+      "name": "design-suite",
+      "source": "./plugins/design-suite",
+      "description": "Guided UI/UX design review suite. Run /designcheck to review color, UI, typography, layout, motion, accessibility and writing. Bundles Jakub Krehel's design skills."
+    }
+  ]
+}

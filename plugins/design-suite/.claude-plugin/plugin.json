@@ -1,0 +1,17 @@
+{
+  "name": "design-suite",
+  "version": "1.0.0",
+  "description": "Guided UI/UX design review suite. /designcheck asks which dimensions to review (color, UI, typography, layout, motion, accessibility, writing) then runs the matching skills and compiles one ranked report. Bundles Jakub Krehel's design skills.",
+  "author": {
+    "name": "ZohanL"
+  },
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "review",
+    "accessibility",
+    "typography",
+    "color"
+  ]
+}
